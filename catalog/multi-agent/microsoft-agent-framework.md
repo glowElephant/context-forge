@@ -9,14 +9,14 @@ when_to_use: MS 공식 agent framework (Python + .NET). 여러 에이전트가 �
 priority: 3
 status: active
 score:
-  popularity: 5
+  popularity: 1
   activity: 5
   reviews: 3
   quality: 3
   trust: 3
-  total: 19
+  total: 15
   tier: 2
-  last_scored: 2026-11-01
+  last_scored: 2026-12-01
 ---
 
 # microsoft-agent-framework

@@ -10,13 +10,13 @@ priority: 3
 status: archived
 score:
   popularity: 3
-  activity: 2
+  activity: 1
   reviews: 3
   quality: 3
   trust: 3
-  total: 14
+  total: 13
   tier: 3
-  last_scored: 2026-11-01
+  last_scored: 2026-12-01
 ---
 
 # overstory

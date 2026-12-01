@@ -7,16 +7,16 @@ source: https://github.com/glowElephant/rails_ai_agents
 upstream: https://github.com/ThibautBaissac/rails_ai_agents
 when_to_use: Rails 특화 스킬·에이전트·훅·MCP 묶음. Claude Code/Codex skills 또는 agent 스킬을 채택할 때 참고
 priority: 3
-status: active
+status: archived
 score:
   popularity: 3
-  activity: 2
+  activity: 1
   reviews: 3
   quality: 3
   trust: 3
-  total: 14
-  tier: 2
-  last_scored: 2026-11-01
+  total: 13
+  tier: 3
+  last_scored: 2026-12-01
 ---
 
 # rails_ai_agents
