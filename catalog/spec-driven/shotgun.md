@@ -7,16 +7,16 @@ source: https://github.com/glowElephant/shotgun
 upstream: https://github.com/shotgun-sh/shotgun
 when_to_use: 코드베이스 인지형 spec 작성. Spec-Driven Development 워크플로우를 도입할 때 참고
 priority: 3
-status: active
+status: archived
 score:
   popularity: 3
-  activity: 2
+  activity: 1
   reviews: 3
   quality: 3
   trust: 3
-  total: 14
-  tier: 2
-  last_scored: 2026-11-01
+  total: 13
+  tier: 3
+  last_scored: 2026-12-01
 ---
 
 # shotgun

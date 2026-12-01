@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-01",
+  "updated_at": "2026-12-01",
   "policy": {
     "tier1_band": [
       18,
@@ -31,31 +31,31 @@
       "tier": 3
     },
     {
-      "name": "claude-code-subagents",
-      "category": "multi-agent",
-      "total": 13,
-      "tier": 3
-    },
-    {
       "name": "awesome-copilot-agents",
       "category": "multi-agent",
       "total": 13,
       "tier": 3
     },
     {
-      "name": "Continuous-Claude-v3",
+      "name": "overstory",
       "category": "multi-agent",
-      "total": 14,
+      "total": 13,
+      "tier": 3
+    },
+    {
+      "name": "rails_ai_agents",
+      "category": "skills",
+      "total": 13,
+      "tier": 3
+    },
+    {
+      "name": "shotgun",
+      "category": "spec-driven",
+      "total": 13,
       "tier": 3
     },
     {
       "name": "claude-agents",
-      "category": "multi-agent",
-      "total": 14,
-      "tier": 3
-    },
-    {
-      "name": "overstory",
       "category": "multi-agent",
       "total": 14,
       "tier": 3
@@ -71,24 +71,6 @@
       "category": "skills",
       "total": 14,
       "tier": 3
-    },
-    {
-      "name": "rails_ai_agents",
-      "category": "skills",
-      "total": 14,
-      "tier": 2
-    },
-    {
-      "name": "shotgun",
-      "category": "spec-driven",
-      "total": 14,
-      "tier": 2
-    },
-    {
-      "name": "awesome-openclaw-agents",
-      "category": "agents-md",
-      "total": 18,
-      "tier": 2
     },
     {
       "name": "claude-code-ultimate-guide",
@@ -145,38 +127,44 @@
       "tier": 2
     },
     {
-      "name": "awesome-mcp-discovery",
+      "name": "Figma-Context-MCP",
       "category": "mcp",
       "total": 18,
       "tier": 2
     },
     {
-      "name": "open-saas",
-      "category": "boilerplate",
-      "total": 19,
-      "tier": 2
-    },
-    {
-      "name": "awesome-design-md",
-      "category": "claude-md",
-      "total": 19,
-      "tier": 2
-    },
-    {
-      "name": "Figma-Context-MCP",
-      "category": "mcp",
-      "total": 19,
-      "tier": 2
-    },
-    {
       "name": "awesome-claude-code-subagents",
       "category": "multi-agent",
-      "total": 19,
+      "total": 18,
       "tier": 2
     },
     {
       "name": "ponytail",
       "category": "skills",
+      "total": 18,
+      "tier": 2
+    },
+    {
+      "name": "claude-howto",
+      "category": "claude-md",
+      "total": 18,
+      "tier": 2
+    },
+    {
+      "name": "skills",
+      "category": "skills",
+      "total": 18,
+      "tier": 2
+    },
+    {
+      "name": "awesome-mcp-discovery",
+      "category": "mcp",
+      "total": 19,
+      "tier": 2
+    },
+    {
+      "name": "open-saas",
+      "category": "boilerplate",
       "total": 19,
       "tier": 2
     },
@@ -194,12 +182,6 @@
     },
     {
       "name": "claude-code-templates",
-      "category": "claude-md",
-      "total": 19,
-      "tier": 2
-    },
-    {
-      "name": "claude-howto",
       "category": "claude-md",
       "total": 19,
       "tier": 2
@@ -261,12 +243,6 @@
     {
       "name": "playwright-mcp",
       "category": "mcp",
-      "total": 19,
-      "tier": 2
-    },
-    {
-      "name": "microsoft-agent-framework",
-      "category": "multi-agent",
       "total": 19,
       "tier": 2
     },
@@ -362,12 +338,6 @@
     },
     {
       "name": "skills-mattpocock",
-      "category": "skills",
-      "total": 19,
-      "tier": 2
-    },
-    {
-      "name": "skills",
       "category": "skills",
       "total": 19,
       "tier": 2
