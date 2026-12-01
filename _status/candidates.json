@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-01",
+  "updated_at": "2026-12-01",
   "policy": {
     "scope": "v1",
     "categories": [
@@ -25,341 +25,363 @@
       "name": "morluto/rea",
       "category": "skills",
       "matched_keyword": "agent-skills",
-      "stars": 416856,
-      "pushed_at": "2026-11-01T10:56:51Z",
+      "stars": 486020,
+      "pushed_at": "2026-12-01T22:18:24Z",
       "popularity": 5,
       "activity": 5,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "name": "Shubhamsaboo/awesome-llm-apps",
+      "category": "skills",
+      "matched_keyword": "agent-skills",
+      "stars": 146511,
+      "pushed_at": "2026-11-29T20:52:57Z",
+      "popularity": 5,
+      "activity": 5,
+      "discovered_at": "2026-12-01"
     },
     {
       "url": "https://github.com/JuliusBrussee/caveman",
       "name": "JuliusBrussee/caveman",
       "category": "skills",
       "matched_keyword": "agent-skills",
-      "stars": 116598,
-      "pushed_at": "2026-11-01T07:22:28Z",
+      "stars": 124223,
+      "pushed_at": "2026-12-01T21:56:58Z",
       "popularity": 5,
       "activity": 5,
-      "discovered_at": "2026-11-01"
-    },
-    {
-      "url": "https://github.com/paperclipai/paperclip",
-      "name": "paperclipai/paperclip",
-      "category": "skills",
-      "matched_keyword": "claude-skills",
-      "stars": 109670,
-      "pushed_at": "2026-11-01T10:38:52Z",
-      "popularity": 5,
-      "activity": 5,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
     },
     {
       "url": "https://github.com/Leonxlnx/taste-skill",
       "name": "Leonxlnx/taste-skill",
       "category": "skills",
       "matched_keyword": "agent-skills",
-      "stars": 107364,
-      "pushed_at": "2026-10-31T07:59:58Z",
+      "stars": 124126,
+      "pushed_at": "2026-11-26T23:58:12Z",
       "popularity": 5,
       "activity": 5,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
     },
     {
       "url": "https://github.com/pbakaus/impeccable",
       "name": "pbakaus/impeccable",
       "category": "skills",
       "matched_keyword": "agent-skills",
-      "stars": 98762,
-      "pushed_at": "2026-11-01T11:02:02Z",
+      "stars": 120282,
+      "pushed_at": "2026-12-01T21:28:21Z",
       "popularity": 5,
       "activity": 5,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/nexu-io/openmotion",
+      "name": "nexu-io/openmotion",
+      "category": "claude-md",
+      "matched_keyword": "claude-md",
+      "stars": 18144,
+      "pushed_at": "2026-12-01T15:29:20Z",
+      "popularity": 5,
+      "activity": 5,
+      "discovered_at": "2026-12-01"
     },
     {
       "url": "https://github.com/HKUDS/DeepCode",
       "name": "HKUDS/DeepCode",
       "category": "multi-agent",
       "matched_keyword": "multi-agent-orchestration",
-      "stars": 16780,
-      "pushed_at": "2026-10-31T11:11:24Z",
+      "stars": 16889,
+      "pushed_at": "2026-12-01T17:27:57Z",
       "popularity": 5,
       "activity": 5,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
     },
     {
       "url": "https://github.com/bmad-code-org/BMAD-METHOD",
       "name": "bmad-code-org/BMAD-METHOD",
       "category": "spec-driven",
       "matched_keyword": "spec-driven-development",
-      "stars": 54840,
-      "pushed_at": "2026-11-01T03:00:45Z",
+      "stars": 56019,
+      "pushed_at": "2026-12-01T04:50:03Z",
       "popularity": 5,
       "activity": 5,
-      "discovered_at": "2026-11-01"
-    },
-    {
-      "url": "https://github.com/zylon-ai/private-gpt",
-      "name": "zylon-ai/private-gpt",
-      "category": "mcp",
-      "matched_keyword": "mcp-servers",
-      "stars": 57625,
-      "pushed_at": "2026-10-29T13:49:17Z",
-      "popularity": 5,
-      "activity": 5,
-      "discovered_at": "2026-11-01"
-    },
-    {
-      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
-      "name": "DayuanJiang/next-ai-draw-io",
-      "category": "mcp",
-      "matched_keyword": "mcp-servers",
-      "stars": 36534,
-      "pushed_at": "2026-11-01T05:00:47Z",
-      "popularity": 5,
-      "activity": 5,
-      "discovered_at": "2026-11-01"
-    },
-    {
-      "url": "https://github.com/t8y2/dbx",
-      "name": "t8y2/dbx",
-      "category": "mcp",
-      "matched_keyword": "mcp-servers",
-      "stars": 28423,
-      "pushed_at": "2026-11-01T09:33:00Z",
-      "popularity": 5,
-      "activity": 5,
-      "discovered_at": "2026-11-01"
-    },
-    {
-      "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
-      "name": "Evil0ctal/Douyin_TikTok_Download_API",
-      "category": "mcp",
-      "matched_keyword": "mcp-servers",
-      "stars": 21038,
-      "pushed_at": "2026-11-01T00:46:56Z",
-      "popularity": 5,
-      "activity": 5,
-      "discovered_at": "2026-11-01"
-    },
-    {
-      "url": "https://github.com/xerj-org/xerj",
-      "name": "xerj-org/xerj",
-      "category": "mcp",
-      "matched_keyword": "mcp-servers",
-      "stars": 18537,
-      "pushed_at": "2026-11-01T10:23:15Z",
-      "popularity": 5,
-      "activity": 5,
-      "discovered_at": "2026-11-01"
-    },
-    {
-      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
-      "name": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "claude-md",
-      "matched_keyword": "claude-md",
-      "stars": 6367,
-      "pushed_at": "2026-10-28T03:10:14Z",
-      "popularity": 4,
-      "activity": 5,
-      "discovered_at": "2026-11-01"
-    },
-    {
-      "url": "https://github.com/IBM/AssetOpsBench",
-      "name": "IBM/AssetOpsBench",
-      "category": "multi-agent",
-      "matched_keyword": "multi-agent-orchestration",
-      "stars": 2409,
-      "pushed_at": "2026-10-31T01:50:17Z",
-      "popularity": 4,
-      "activity": 5,
-      "discovered_at": "2026-11-01"
-    },
-    {
-      "url": "https://github.com/soumatheusgomes/vibe-coding-toolkit",
-      "name": "soumatheusgomes/vibe-coding-toolkit",
-      "category": "multi-agent",
-      "matched_keyword": "claude-subagents",
-      "stars": 2179,
-      "pushed_at": "2026-10-30T00:45:50Z",
-      "popularity": 4,
-      "activity": 5,
-      "discovered_at": "2026-11-01"
-    },
-    {
-      "url": "https://github.com/deusyu/translate-book",
-      "name": "deusyu/translate-book",
-      "category": "multi-agent",
-      "matched_keyword": "claude-subagents",
-      "stars": 2171,
-      "pushed_at": "2026-10-29T16:46:02Z",
-      "popularity": 4,
-      "activity": 5,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
     },
     {
       "url": "https://github.com/google/elephant-goldfish-model",
       "name": "google/elephant-goldfish-model",
       "category": "spec-driven",
       "matched_keyword": "spec-driven-development",
-      "stars": 8321,
-      "pushed_at": "2026-10-30T09:33:24Z",
+      "stars": 24383,
+      "pushed_at": "2026-12-01T19:58:34Z",
+      "popularity": 5,
+      "activity": 5,
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/koala73/worldmonitor",
+      "name": "koala73/worldmonitor",
+      "category": "mcp",
+      "matched_keyword": "mcp-servers",
+      "stars": 91392,
+      "pushed_at": "2026-12-01T21:28:42Z",
+      "popularity": 5,
+      "activity": 5,
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/sansan0/TrendRadar",
+      "name": "sansan0/TrendRadar",
+      "category": "mcp",
+      "matched_keyword": "mcp-servers",
+      "stars": 64009,
+      "pushed_at": "2026-11-29T13:23:53Z",
+      "popularity": 5,
+      "activity": 5,
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "name": "zylon-ai/private-gpt",
+      "category": "mcp",
+      "matched_keyword": "mcp-servers",
+      "stars": 57671,
+      "pushed_at": "2026-12-01T10:43:27Z",
+      "popularity": 5,
+      "activity": 5,
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "name": "DayuanJiang/next-ai-draw-io",
+      "category": "mcp",
+      "matched_keyword": "mcp-servers",
+      "stars": 37285,
+      "pushed_at": "2026-12-01T20:57:23Z",
+      "popularity": 5,
+      "activity": 5,
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/t8y2/dbx",
+      "name": "t8y2/dbx",
+      "category": "mcp",
+      "matched_keyword": "mcp-servers",
+      "stars": 32096,
+      "pushed_at": "2026-12-01T18:29:37Z",
+      "popularity": 5,
+      "activity": 5,
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/ersinkoc/phonebox",
+      "name": "ersinkoc/phonebox",
+      "category": "boilerplate",
+      "matched_keyword": "ai-coding-template",
+      "stars": 10036,
+      "pushed_at": "2026-12-01T22:07:24Z",
+      "popularity": 5,
+      "activity": 5,
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/Illyism/seo-skills",
+      "name": "Illyism/seo-skills",
+      "category": "claude-md",
+      "matched_keyword": "claude-md",
+      "stars": 2277,
+      "pushed_at": "2026-12-01T14:04:40Z",
       "popularity": 4,
       "activity": 5,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/aoci-spec/aoci-code",
+      "name": "aoci-spec/aoci-code",
+      "category": "agents-md",
+      "matched_keyword": "agents-md",
+      "stars": 3161,
+      "pushed_at": "2026-12-01T20:44:12Z",
+      "popularity": 4,
+      "activity": 5,
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/sandbox-quantum/switch",
+      "name": "sandbox-quantum/switch",
+      "category": "multi-agent",
+      "matched_keyword": "multi-agent-orchestration",
+      "stars": 5007,
+      "pushed_at": "2026-12-01T21:45:13Z",
+      "popularity": 4,
+      "activity": 5,
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/matt1398/claude-devtools",
+      "name": "matt1398/claude-devtools",
+      "category": "multi-agent",
+      "matched_keyword": "claude-subagents",
+      "stars": 4058,
+      "pushed_at": "2026-11-28T08:40:34Z",
+      "popularity": 4,
+      "activity": 5,
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/IBM/AssetOpsBench",
+      "name": "IBM/AssetOpsBench",
+      "category": "multi-agent",
+      "matched_keyword": "multi-agent-orchestration",
+      "stars": 2546,
+      "pushed_at": "2026-11-30T20:32:54Z",
+      "popularity": 4,
+      "activity": 5,
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/deusyu/translate-book",
+      "name": "deusyu/translate-book",
+      "category": "multi-agent",
+      "matched_keyword": "claude-subagents",
+      "stars": 2508,
+      "pushed_at": "2026-12-01T16:48:00Z",
+      "popularity": 4,
+      "activity": 5,
+      "discovered_at": "2026-12-01"
     },
     {
       "url": "https://github.com/Gentleman-Programming/gentle-ai",
       "name": "Gentleman-Programming/gentle-ai",
       "category": "spec-driven",
       "matched_keyword": "spec-driven-development",
-      "stars": 8163,
-      "pushed_at": "2026-11-01T03:58:03Z",
+      "stars": 9706,
+      "pushed_at": "2026-12-01T06:05:58Z",
       "popularity": 4,
       "activity": 5,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
     },
     {
       "url": "https://github.com/JetBrains/thinkrail",
       "name": "JetBrains/thinkrail",
       "category": "spec-driven",
       "matched_keyword": "spec-driven-development",
-      "stars": 6867,
-      "pushed_at": "2026-11-01T06:52:35Z",
+      "stars": 8519,
+      "pushed_at": "2026-12-01T22:10:26Z",
       "popularity": 4,
       "activity": 5,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
     },
     {
-      "url": "https://github.com/maxritter/qualitylayer",
-      "name": "maxritter/qualitylayer",
+      "url": "https://github.com/Gentleman-Programming/gentle-shell",
+      "name": "Gentleman-Programming/gentle-shell",
       "category": "spec-driven",
       "matched_keyword": "spec-driven-development",
-      "stars": 2109,
-      "pushed_at": "2026-11-01T09:50:44Z",
+      "stars": 3118,
+      "pushed_at": "2026-12-01T18:40:39Z",
       "popularity": 4,
       "activity": 5,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
     },
     {
       "url": "https://github.com/ai-boost/awesome-image-video-prompts",
       "name": "ai-boost/awesome-image-video-prompts",
       "category": "prompts",
       "matched_keyword": "awesome-prompts",
-      "stars": 3419,
-      "pushed_at": "2026-11-01T07:47:47Z",
+      "stars": 3646,
+      "pushed_at": "2026-12-01T20:05:34Z",
       "popularity": 4,
       "activity": 5,
-      "discovered_at": "2026-11-01"
-    },
-    {
-      "url": "https://github.com/EgoAlpha/prompt-in-context-learning",
-      "name": "EgoAlpha/prompt-in-context-learning",
-      "category": "prompts",
-      "matched_keyword": "awesome-prompts",
-      "stars": 2251,
-      "pushed_at": "2026-11-01T01:00:04Z",
-      "popularity": 4,
-      "activity": 5,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
     },
     {
       "url": "https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts",
       "name": "YouMind-OpenLab/awesome-seedance-2-prompts",
       "category": "prompts",
       "matched_keyword": "awesome-prompts",
-      "stars": 2187,
-      "pushed_at": "2026-11-01T04:51:08Z",
+      "stars": 2268,
+      "pushed_at": "2026-11-28T17:02:06Z",
       "popularity": 4,
       "activity": 5,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
     },
     {
-      "url": "https://github.com/elementalsouls/Claude-OSINT",
-      "name": "elementalsouls/Claude-OSINT",
+      "url": "https://github.com/EgoAlpha/prompt-in-context-learning",
+      "name": "EgoAlpha/prompt-in-context-learning",
+      "category": "prompts",
+      "matched_keyword": "awesome-prompts",
+      "stars": 2253,
+      "pushed_at": "2026-12-01T01:00:04Z",
+      "popularity": 4,
+      "activity": 5,
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/Trystan-SA/product-engineer-skills",
+      "name": "Trystan-SA/product-engineer-skills",
       "category": "claude-md",
       "matched_keyword": "claude-md",
-      "stars": 2943,
-      "pushed_at": "2026-10-20T22:20:34Z",
+      "stars": 2069,
+      "pushed_at": "2026-11-23T14:58:40Z",
       "popularity": 4,
       "activity": 4,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
     },
     {
-      "url": "https://github.com/nateherkai/herk-edit-kit",
-      "name": "nateherkai/herk-edit-kit",
-      "category": "claude-md",
-      "matched_keyword": "claude-code-template",
-      "stars": 2473,
-      "pushed_at": "2026-10-14T12:51:12Z",
-      "popularity": 4,
-      "activity": 4,
-      "discovered_at": "2026-11-01"
-    },
-    {
-      "url": "https://github.com/Sahir619/fable-method",
-      "name": "Sahir619/fable-method",
-      "category": "claude-md",
-      "matched_keyword": "claude-md",
-      "stars": 2311,
-      "pushed_at": "2026-10-03T00:38:29Z",
-      "popularity": 4,
-      "activity": 4,
-      "discovered_at": "2026-11-01"
-    },
-    {
-      "url": "https://github.com/nirholas/fresh-start",
-      "name": "nirholas/fresh-start",
+      "url": "https://github.com/deusyu/harness-engineering",
+      "name": "deusyu/harness-engineering",
       "category": "agents-md",
       "matched_keyword": "agents-md",
-      "stars": 6238,
-      "pushed_at": "2026-10-10T22:40:50Z",
+      "stars": 6336,
+      "pushed_at": "2026-11-23T10:07:12Z",
       "popularity": 4,
       "activity": 4,
-      "discovered_at": "2026-11-01"
-    },
-    {
-      "url": "https://github.com/ageerle/ruoyi-ai",
-      "name": "ageerle/ruoyi-ai",
-      "category": "multi-agent",
-      "matched_keyword": "multi-agent-orchestration",
-      "stars": 5803,
-      "pushed_at": "2026-10-21T17:04:10Z",
-      "popularity": 4,
-      "activity": 4,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
     },
     {
       "url": "https://github.com/langgptai/awesome-claude-prompts",
       "name": "langgptai/awesome-claude-prompts",
       "category": "prompts",
       "matched_keyword": "awesome-prompts",
-      "stars": 5555,
-      "pushed_at": "2026-10-15T23:15:53Z",
+      "stars": 5614,
+      "pushed_at": "2026-11-14T04:23:23Z",
       "popularity": 4,
       "activity": 4,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
     },
     {
-      "url": "https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts",
-      "name": "Evolink-AI/awesome-gpt-image-2-API-Prompts",
+      "url": "https://github.com/dongshuyan/Awesome-Prompts",
+      "name": "dongshuyan/Awesome-Prompts",
       "category": "prompts",
       "matched_keyword": "awesome-prompts",
-      "stars": 17371,
-      "pushed_at": "2026-07-18T06:23:28Z",
-      "popularity": 5,
-      "activity": 2,
-      "discovered_at": "2026-11-01"
+      "stars": 2031,
+      "pushed_at": "2026-11-21T02:38:07Z",
+      "popularity": 4,
+      "activity": 4,
+      "discovered_at": "2026-12-01"
     },
     {
-      "url": "https://github.com/study8677/awesome-architecture",
-      "name": "study8677/awesome-architecture",
-      "category": "boilerplate",
-      "matched_keyword": "ai-coding-template",
-      "stars": 2491,
-      "pushed_at": "2026-09-21T03:20:49Z",
+      "url": "https://github.com/nateherkai/herk-edit-kit",
+      "name": "nateherkai/herk-edit-kit",
+      "category": "claude-md",
+      "matched_keyword": "claude-code-template",
+      "stars": 3313,
+      "pushed_at": "2026-10-14T12:51:12Z",
       "popularity": 4,
       "activity": 3,
-      "discovered_at": "2026-11-01"
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/elementalsouls/Claude-OSINT",
+      "name": "elementalsouls/Claude-OSINT",
+      "category": "claude-md",
+      "matched_keyword": "claude-md",
+      "stars": 3217,
+      "pushed_at": "2026-10-20T22:20:34Z",
+      "popularity": 4,
+      "activity": 3,
+      "discovered_at": "2026-12-01"
     }
   ]
 }
