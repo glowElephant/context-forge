@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01",
+  "updated_at": "2027-01-01",
   "policy": {
     "tier1_band": [
       18,
@@ -91,12 +91,6 @@
       "tier": 2
     },
     {
-      "name": "orchestration-pattern",
-      "category": "multi-agent",
-      "total": 18,
-      "tier": 2
-    },
-    {
       "name": "swarms",
       "category": "multi-agent",
       "total": 18,
@@ -133,20 +127,8 @@
       "tier": 2
     },
     {
-      "name": "awesome-claude-code-subagents",
-      "category": "multi-agent",
-      "total": 18,
-      "tier": 2
-    },
-    {
       "name": "ponytail",
       "category": "skills",
-      "total": 18,
-      "tier": 2
-    },
-    {
-      "name": "claude-howto",
-      "category": "claude-md",
       "total": 18,
       "tier": 2
     },
@@ -154,6 +136,18 @@
       "name": "skills",
       "category": "skills",
       "total": 18,
+      "tier": 2
+    },
+    {
+      "name": "awesome-claude-code-subagents",
+      "category": "multi-agent",
+      "total": 19,
+      "tier": 2
+    },
+    {
+      "name": "claude-howto",
+      "category": "claude-md",
+      "total": 19,
       "tier": 2
     },
     {

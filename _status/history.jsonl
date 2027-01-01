@@ -420,3 +420,6 @@
 {"ts": "2026-12-01T22:21:09+00:00", "event": "discover", "name": "langgptai/awesome-claude-prompts", "category": "prompts", "after": {"popularity": 4, "activity": 4}}
 {"ts": "2026-12-01T22:21:09+00:00", "event": "discover", "name": "dongshuyan/Awesome-Prompts", "category": "prompts", "after": {"popularity": 4, "activity": 4}}
 {"ts": "2026-12-01T22:21:09+00:00", "event": "discover", "name": "ersinkoc/phonebox", "category": "boilerplate", "after": {"popularity": 5, "activity": 5}}
+{"ts": "2027-01-01T10:50:56+00:00", "event": "rescore", "name": "claude-howto", "category": "claude-md", "before": {"total": 18, "tier": 2, "status": "active"}, "after": {"total": 19, "tier": 2, "status": "active"}, "reason": "rescore"}
+{"ts": "2027-01-01T10:51:02+00:00", "event": "rescore", "name": "awesome-claude-code-subagents", "category": "multi-agent", "before": {"total": 18, "tier": 2, "status": "active"}, "after": {"total": 19, "tier": 2, "status": "active"}, "reason": "rescore"}
+{"ts": "2027-01-01T10:51:04+00:00", "event": "rescore", "name": "orchestration-pattern", "category": "multi-agent", "before": {"total": 18, "tier": 2, "status": "active"}, "after": {"total": 17, "tier": 2, "status": "active"}, "reason": "rescore"}
