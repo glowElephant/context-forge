@@ -17,7 +17,7 @@ score:
   trust: 3
   total: 19
   tier: 2
-  last_scored: 2026-12-01
+  last_scored: 2027-01-01
 ---
 
 # Copilot instructions pattern
