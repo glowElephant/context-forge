@@ -7,16 +7,16 @@ source: https://github.com/glowElephant/Awesome-Context-Engineering
 upstream: https://github.com/Meirtz/Awesome-Context-Engineering
 when_to_use: Context Engineering 서베이. 프롬프트 엔지니어링 패턴이 필요할 때 참고
 priority: 3
-status: active
+status: archived
 score:
   popularity: 4
-  activity: 2
+  activity: 1
   reviews: 3
   quality: 3
   trust: 3
-  total: 15
-  tier: 2
-  last_scored: 2026-10-01
+  total: 14
+  tier: 3
+  last_scored: 2027-01-01
 ---
 
 # Awesome-Context-Engineering

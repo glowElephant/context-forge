@@ -25,13 +25,13 @@
       "tier": 3
     },
     {
-      "name": "claude-code-sub-agents",
+      "name": "awesome-copilot-agents",
       "category": "multi-agent",
       "total": 13,
       "tier": 3
     },
     {
-      "name": "awesome-copilot-agents",
+      "name": "claude-code-sub-agents",
       "category": "multi-agent",
       "total": 13,
       "tier": 3
@@ -55,10 +55,40 @@
       "tier": 3
     },
     {
+      "name": "awesome-mcp-servers-appcypher",
+      "category": "mcp",
+      "total": 14,
+      "tier": 3
+    },
+    {
       "name": "claude-agents",
       "category": "multi-agent",
       "total": 14,
       "tier": 3
+    },
+    {
+      "name": "maestro-orchestrate",
+      "category": "multi-agent",
+      "total": 14,
+      "tier": 2
+    },
+    {
+      "name": "myclaude",
+      "category": "multi-agent",
+      "total": 14,
+      "tier": 3
+    },
+    {
+      "name": "Awesome-Context-Engineering",
+      "category": "prompts",
+      "total": 14,
+      "tier": 3
+    },
+    {
+      "name": "awesome-claude-code-plugins",
+      "category": "skills",
+      "total": 14,
+      "tier": 2
     },
     {
       "name": "claude-code-hooks-mastery",
@@ -73,14 +103,56 @@
       "tier": 3
     },
     {
+      "name": "gsd-2",
+      "category": "spec-driven",
+      "total": 14,
+      "tier": 3
+    },
+    {
+      "name": "awesome-design-md",
+      "category": "claude-md",
+      "total": 18,
+      "tier": 2
+    },
+    {
       "name": "claude-code-ultimate-guide",
       "category": "claude-md",
       "total": 18,
       "tier": 2
     },
     {
+      "name": "design.md",
+      "category": "claude-md",
+      "total": 18,
+      "tier": 2
+    },
+    {
+      "name": "pro-workflow",
+      "category": "conventions",
+      "total": 18,
+      "tier": 2
+    },
+    {
+      "name": "tdd-guard",
+      "category": "conventions",
+      "total": 18,
+      "tier": 2
+    },
+    {
       "name": "tweakcc",
       "category": "conventions",
+      "total": 18,
+      "tier": 2
+    },
+    {
+      "name": "Figma-Context-MCP",
+      "category": "mcp",
+      "total": 18,
+      "tier": 2
+    },
+    {
+      "name": "awesome-codex-subagents",
+      "category": "multi-agent",
       "total": 18,
       "tier": 2
     },
@@ -97,6 +169,18 @@
       "tier": 2
     },
     {
+      "name": "awesome-agent-skills-heilcheng",
+      "category": "skills",
+      "total": 18,
+      "tier": 2
+    },
+    {
+      "name": "awesome-claude-code-toolkit",
+      "category": "skills",
+      "total": 18,
+      "tier": 2
+    },
+    {
       "name": "buildwithclaude",
       "category": "skills",
       "total": 18,
@@ -105,24 +189,6 @@
     {
       "name": "microsoft-skills",
       "category": "skills",
-      "total": 18,
-      "tier": 2
-    },
-    {
-      "name": "potpie",
-      "category": "spec-driven",
-      "total": 18,
-      "tier": 2
-    },
-    {
-      "name": "design.md",
-      "category": "claude-md",
-      "total": 18,
-      "tier": 2
-    },
-    {
-      "name": "Figma-Context-MCP",
-      "category": "mcp",
       "total": 18,
       "tier": 2
     },
@@ -139,21 +205,15 @@
       "tier": 2
     },
     {
-      "name": "awesome-claude-code-subagents",
-      "category": "multi-agent",
-      "total": 19,
+      "name": "potpie",
+      "category": "spec-driven",
+      "total": 18,
       "tier": 2
     },
     {
-      "name": "claude-howto",
-      "category": "claude-md",
-      "total": 19,
-      "tier": 2
-    },
-    {
-      "name": "awesome-mcp-discovery",
-      "category": "mcp",
-      "total": 19,
+      "name": "spec-workflow-mcp",
+      "category": "spec-driven",
+      "total": 18,
       "tier": 2
     },
     {
@@ -181,6 +241,12 @@
       "tier": 2
     },
     {
+      "name": "claude-howto",
+      "category": "claude-md",
+      "total": 19,
+      "tier": 2
+    },
+    {
       "name": "everything-claude-code",
       "category": "claude-md",
       "total": 19,
@@ -189,6 +255,12 @@
     {
       "name": "gstack-claude-toolkit",
       "category": "claude-md",
+      "total": 19,
+      "tier": 2
+    },
+    {
+      "name": "awesome-mcp-discovery",
+      "category": "mcp",
       "total": 19,
       "tier": 2
     },
@@ -237,6 +309,12 @@
     {
       "name": "playwright-mcp",
       "category": "mcp",
+      "total": 19,
+      "tier": 2
+    },
+    {
+      "name": "awesome-claude-code-subagents",
+      "category": "multi-agent",
       "total": 19,
       "tier": 2
     },

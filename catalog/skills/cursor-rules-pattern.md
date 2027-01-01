@@ -8,16 +8,16 @@ upstream: https://github.com/PatrickJS/awesome-cursorrules
 when_to_use: Project where Cursor is the primary editor (or one of multiple editors). Use to bootstrap `.cursorrules` and `.cursor/rules/*.mdc` with battle-tested patterns.
 priority: 4
 applies_to_files: [.cursorrules, .cursor]
-status: active
+status: archived
 score:
   popularity: 5
-  activity: 2
+  activity: 1
   reviews: 3
   quality: 3
   trust: 3
-  total: 16
-  tier: 2
-  last_scored: 2026-10-01
+  total: 15
+  tier: 3
+  last_scored: 2027-01-01
 ---
 
 # Cursor rules pattern
