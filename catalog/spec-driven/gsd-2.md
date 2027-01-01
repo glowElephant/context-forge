@@ -7,16 +7,16 @@ source: https://github.com/glowElephant/gsd-2
 upstream: https://github.com/gsd-build/gsd-2
 when_to_use: get-shit-done 후속작 (긴 시간 자율 작업 컨텍스트 보존). Spec-Driven Development 워크플로우를 도입할 때 참고
 priority: 3
-status: active
+status: archived
 score:
   popularity: 4
-  activity: 2
+  activity: 1
   reviews: 3
   quality: 3
   trust: 3
-  total: 15
-  tier: 2
-  last_scored: 2026-10-01
+  total: 14
+  tier: 3
+  last_scored: 2027-01-01
 ---
 
 # gsd-2

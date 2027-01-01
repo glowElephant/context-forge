@@ -7,16 +7,16 @@ source: https://github.com/glowElephant/andrej-karpathy-skills
 upstream: https://github.com/forrestchang/andrej-karpathy-skills
 when_to_use: Solo developer or small team that wants one carefully-crafted CLAUDE.md instead of a sprawling skill/rules tree. Especially relevant when the project codebase is small enough to articulate "here's how to write code in this repo" in one document.
 priority: 4
-status: active
+status: archived
 score:
   popularity: 5
-  activity: 2
+  activity: 1
   reviews: 3
   quality: 3
   trust: 3
-  total: 16
-  tier: 2
-  last_scored: 2026-10-01
+  total: 15
+  tier: 3
+  last_scored: 2027-01-01
 ---
 
 # Karpathy-style single CLAUDE.md

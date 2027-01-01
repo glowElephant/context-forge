@@ -7,16 +7,16 @@ source: https://github.com/glowElephant/myclaude
 upstream: https://github.com/stellarlinkco/myclaude
 when_to_use: Claude/Codex/Gemini 합동 워크플로우. 여러 에이전트가 협업·오케스트레이션될 때 참고
 priority: 3
-status: active
+status: archived
 score:
   popularity: 4
-  activity: 2
+  activity: 1
   reviews: 3
   quality: 3
   trust: 3
-  total: 15
-  tier: 2
-  last_scored: 2026-10-01
+  total: 14
+  tier: 3
+  last_scored: 2027-01-01
 ---
 
 # myclaude

@@ -10,13 +10,13 @@ priority: 3
 status: archived
 score:
   popularity: 4
-  activity: 3
+  activity: 2
   reviews: 3
   quality: 3
   trust: 3
-  total: 16
+  total: 15
   tier: 3
-  last_scored: 2026-10-01
+  last_scored: 2027-01-01
 ---
 
 # openclaw-mission-control
